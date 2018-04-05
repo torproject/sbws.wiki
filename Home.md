@@ -4,7 +4,7 @@ Find a date: https://ethercalc.org/xs6s6k1wfb13
 
 # Working hours
 
-@juga0: in principle from 11 to 13 (or 15 to 17?, hmm) UTC, M-F
+@juga0: in principle, 9-11 (or 13-15?) UTC, M-F
 
 # Planning
 
