@@ -34,16 +34,26 @@ Find a date: https://ethercalc.org/xs6s6k1wfb13
 
 @juga0:
 
-* [ ] try to organize weekly meeting
-* [ ] #39, #52
+* [X] try to organize weekly meeting -> Thursdays 22UTC
+* [X] #39, #52
+* [X] #62, #33
 * [ ] try https://github.com/tomrittervg/bwauth-tools with tesnet results?, @@pastly do it?
     * [ ] where do we get torflow data from testnet?
-* [ ] write v3bw format (https://gitweb.torproject.org/torflow.git/tree/NetworkScanners/BwAuthority/README.spec.txt#n332) with version in https://gitweb.torproject.org/torspec.git/tree/dir-list-spec.txt?
 * [ ] decide what to do with the spec vs doc with @pastly?
 * [ ] what functionality is missing for 1.0?
+
 ## 2018/04/9-15
+
+#juga0:
+
+* [ ] write v3bw format (https://gitweb.torproject.org/torflow.git/tree/NetworkScanners/BwAuthority/README.spec.txt#n332) with version in https://gitweb.torproject.org/torspec.git/tree/dir-list-spec.txt?
+* [ ] comment/fix #64
+* [ ] more doc and bug fixes in sbws
+
 ## 2018/04/16-22
 ## 2018/04/23-30
 
 @pastly:
 * [ ] Get paper work back stating I can/cannot release sbws
+
+
