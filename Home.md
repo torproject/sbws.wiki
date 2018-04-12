@@ -58,6 +58,7 @@ Find a date: https://ethercalc.org/xs6s6k1wfb13
 - [ ] Contributing.rst/style guide
 - [ ] Docstrings as I get to them in tests
 - [ ] Run an sbws client and/or an sbws server on a new machine if I can get python3 installed in my $HOME
+- [X] IPv6 compatibility tests (and one fix to make it work!)
 
 ## 2018/04/16-22
 ## 2018/04/23-30
