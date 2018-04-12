@@ -9,3 +9,5 @@ Given the latest data from moria and the latest data from my sbws client running
 - Without scaling: https://share.riseup.net/#5orp895po6OCna-_0xMe1g
 
 Those links will allegedly die in about week. Today is 12 April 2018.
+
+URLs for getting v3bw files from all the bwauths can be found in [this script](https://github.com/tomrittervg/bwauth-tools/blob/master/download_files.py) from tjr
