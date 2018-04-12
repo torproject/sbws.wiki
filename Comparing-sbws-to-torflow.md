@@ -10,6 +10,6 @@ Given the latest data from moria and the latest data from my sbws client running
 
 Those links will allegedly die in about week. Today is 12 April 2018.
 
-Torflow looks a lot like itself. Three bwauths havethe same curve. https://share.riseup.net/#Nc5ptHd-sIUvKawD9J8vbw
+Torflow looks a lot like itself. Three bwauths havethe same curve. https://share.riseup.net/#4y1cUu2q3fUlXKq11F5HLg
 
 URLs for getting v3bw files from all the bwauths can be found in [this script](https://github.com/tomrittervg/bwauth-tools/blob/master/download_files.py) from tjr. If you run the script directly, faravahar should be commented out.
