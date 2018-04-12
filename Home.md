@@ -53,9 +53,9 @@ Find a date: https://ethercalc.org/xs6s6k1wfb13
 @pastly:
 
 - [ ] More unit tests to turn 3.99 (files covered 100%) into 12.00
-- [ ] Merge and make even better some tests to enforce code style and static analysis outside of my personal editor.
+- [X] Merge and make even better some tests to enforce code style and static analysis outside of my personal editor.
 - [X] Integration test(s)
-- [ ] Contributing.rst/style guide
+- [X] Contributing.rst/style guide
 - [ ] Docstrings as I get to them in tests
 - [ ] Run an sbws client and/or an sbws server on a new machine if I can get python3 installed in my $HOME
 - [X] IPv6 compatibility tests (and one fix to make it work!)
