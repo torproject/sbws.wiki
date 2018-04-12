@@ -59,6 +59,7 @@ Find a date: https://ethercalc.org/xs6s6k1wfb13
 - [ ] Docstrings as I get to them in tests
 - [ ] Run an sbws client and/or an sbws server on a new machine if I can get python3 installed in my $HOME
 - [X] IPv6 compatibility tests (and one fix to make it work!)
+- [X] Compared sbws v3bw files to those from the real bwauths
 
 ## 2018/04/16-22
 ## 2018/04/23-30
