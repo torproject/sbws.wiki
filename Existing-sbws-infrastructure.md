@@ -3,16 +3,16 @@
 ## pastly
 
 - 1 helper relay
-- 1 sbws server
-- 1 sbws client
+- 1 sbws server (down)
+- 1 sbws client (down)
 
 # Test Tor network
 
 ## pastly
 
 - 3 helper relays
-- 2 sbws servers
-- 1 sbws client (sometimes)
+- 2 sbws servers (down)
+- 1 sbws client (down)
 
 ## juga
 
