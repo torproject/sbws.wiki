@@ -10,9 +10,9 @@
 
 ## pastly
 
-- 3 helper relays
-- 2 sbws servers (down)
-- 1 sbws client (down)
+- 1 helper relay
+- 1 sbws server
+- 1 sbws client
 
 ## juga
 
