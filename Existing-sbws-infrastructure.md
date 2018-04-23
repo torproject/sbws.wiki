@@ -2,9 +2,9 @@
 
 ## pastly
 
-- 2 helper relays
-- 1 sbws server (down)
-- 1 sbws client (down)
+- 1 helper relay
+- 1 sbws server
+- 1 sbws client
 
 # Test Tor network
 
