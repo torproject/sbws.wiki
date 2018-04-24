@@ -5,6 +5,8 @@
 - 1 is Ubuntu 16.04
 - 1 is RHEL 6.9 (most likely using EPEL repos)
 
+Plus devs and devs acting as testers on things that aren't Windows.
+
 # PyPI
 
 Is a nonstarter for one Debian Stretch user and the RHEL user.
