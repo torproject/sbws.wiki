@@ -3,7 +3,7 @@
 - 1 would use this as an opportunity to upgrade to Debian Stretch
 - 1 tracks Debian stable (currently Stretch)
 - 1 is Ubuntu 16.04
-- 1 is RHEL 6.9
+- 1 is RHEL 6.9 (most likely using EPEL repos)
 
 # PyPI
 
