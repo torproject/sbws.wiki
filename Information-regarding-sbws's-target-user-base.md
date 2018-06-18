@@ -13,6 +13,11 @@ Is a nonstarter for one Debian Stretch user and the RHEL user.
 
 # Library support
 
+## Python 3
+- Debian stretch (stable): [3.5.3](https://packages.debian.org/stretch/python3)
+- Ubuntu xenial (16.04 LTS) [3.5.1](https://packages.ubuntu.com/xenial/python3)
+- RHEL 6 [3.4.5](http://mirror.utexas.edu/epel/6Server/SRPMS/Packages/p/) ?
+
 ## [Requests](http://docs.python-requests.org/en/master/)
 
 - Debian Jessie has [Requests 2.4.3](https://packages.debian.org/jessie/python3-requests)
